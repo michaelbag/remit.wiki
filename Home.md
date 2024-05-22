@@ -1,0 +1,4 @@
+Basic objects (models):
+
+* [[Equipment]]
+
