@@ -1,7 +1,7 @@
 Basic objects (models):
 
 * [[Equipment]]
- * [[Model]], [[Type]]
+* * [[Model]], [[Type]]
 * [[Service]] (software)
 * [[Resource]] (IT Resource)
  * [[Access Profile]]
